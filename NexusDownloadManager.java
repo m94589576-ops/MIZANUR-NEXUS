@@ -1,4 +1,4 @@
-
+public class NexusDownloadManager {
 package com.mizanur.nexus;
 
 import android.app.DownloadManager;
