@@ -1,0 +1,192 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#05070D"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MIZANUR"
+            android:textColor="#22E4FF"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.25"
+            android:layout_marginTop="35dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NEXUS"
+            android:textColor="#FFFFFF"
+            android:textSize="38sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="THE WORLD, ONE EXPERIENCE."
+            android:textColor="#9AA9BD"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:layout_marginTop="8dp"/>
+
+        <FrameLayout
+            android:layout_width="190dp"
+            android:layout_height="190dp"
+            android:layout_marginTop="35dp"
+            android:background="#101D30">
+
+            <com.mizanur.nexus.NexusLogoView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#142235"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp"
+            android:layout_marginTop="32dp">
+
+            <EditText
+                android:id="@+id/searchInput"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:hint="Search or enter website..."
+                android:textColor="#FFFFFF"
+                android:textColorHint="#9AA9BD"
+                android:singleLine="true"
+                android:inputType="textUri"
+                android:background="@android:color/transparent"/>
+
+            <ImageButton
+                android:id="@+id/searchButton"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:src="@android:drawable/ic_menu_search"
+                android:contentDescription="Search"
+                android:background="#22E4FF"
+                android:tint="#05070D"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SEARCH ENGINE"
+            android:textColor="#22E4FF"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:layout_marginTop="28dp"/>
+
+        <Spinner
+            android:id="@+id/searchEngineSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="#142235"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="QUICK ACCESS"
+            android:textColor="#22E4FF"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:layout_marginTop="30dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="2"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:text="YouTube"
+                android:tag="https://www.youtube.com"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="#142235"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"/>
+
+            <TextView
+                android:text="Instagram"
+                android:tag="https://www.instagram.com"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="#142235"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"/>
+
+            <TextView
+                android:text="Facebook"
+                android:tag="https://www.facebook.com"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="#142235"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"/>
+
+            <TextView
+                android:text="Wikipedia"
+                android:tag="https://www.wikipedia.org"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="#142235"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"/>
+
+            <TextView
+                android:text="Gmail"
+                android:tag="https://mail.google.com"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="#142235"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"/>
+
+            <TextView
+                android:text="Google Maps"
+                android:tag="https://maps.google.com"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="#142235"
+                android:layout_width="0dp"
+                android:layout_height="65dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"/>
+
+        </GridLayout>
+
+    </LinearLayout>
+
+</ScrollView>
