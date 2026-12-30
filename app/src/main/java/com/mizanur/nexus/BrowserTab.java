@@ -8,13 +8,13 @@ public class BrowserTab {
     private final String id;
     private String url;
     private String title;
-    private boolean privateTab;
+    private final boolean privateTab;
     private boolean loading;
     private int progress;
 
     public BrowserTab(String url, boolean privateTab) {
         this.id = UUID.randomUUID().toString();
-        this.url = url;
+        this.url = url == null ? "" : url;
         this.title = "New Tab";
         this.privateTab = privateTab;
         this.loading = false;
@@ -30,7 +30,7 @@ public class BrowserTab {
     }
 
     public void setUrl(String url) {
-        this.url = url;
+        this.url = url == null ? "" : url;
     }
 
     public String getTitle() {
@@ -39,7 +39,7 @@ public class BrowserTab {
 
     public void setTitle(String title) {
         if (title != null && !title.trim().isEmpty()) {
-            this.title = title;
+            this.title = title.trim();
         }
     }
 
