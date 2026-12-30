@@ -19,11 +19,16 @@ public final class SearchEngineManager {
     public static SearchEngine getDefaultEngine(
             Context context) {
 
+        if (context == null) {
+            return SearchEngine.GOOGLE;
+        }
+
         SharedPreferences preferences =
-                context.getSharedPreferences(
-                        PREFS_NAME,
-                        Context.MODE_PRIVATE
-                );
+                context.getApplicationContext()
+                        .getSharedPreferences(
+                                PREFS_NAME,
+                                Context.MODE_PRIVATE
+                        );
 
         String savedName = preferences.getString(
                 KEY_SEARCH_ENGINE,
@@ -37,29 +42,24 @@ public final class SearchEngineManager {
             Context context,
             SearchEngine engine) {
 
-        if (engine == null) {
+        if (context == null || engine == null) {
             return;
         }
 
         SharedPreferences preferences =
-                context.getSharedPreferences(
-                        PREFS_NAME,
-                        Context.MODE_PRIVATE
-                );
+                context.getApplicationContext()
+                        .getSharedPreferences(
+                                PREFS_NAME,
+                                Context.MODE_PRIVATE
+                        );
 
         preferences.edit()
-                .putString(
-                        KEY_SEARCH_ENGINE,
-                        engine.name()
-                )
+                .putString(KEY_SEARCH_ENGINE, engine.name())
                 .apply();
     }
 
-    public static String getEngineName(
-            Context context) {
-
-        return getDefaultEngine(context)
-                .getDisplayName();
+    public static String getEngineName(Context context) {
+        return getDefaultEngine(context).getDisplayName();
     }
 
     public static String createSearchUrl(
@@ -70,7 +70,6 @@ public final class SearchEngineManager {
             return "";
         }
 
-        return getDefaultEngine(context)
-                .search(query);
+        return getDefaultEngine(context).search(query);
     }
 }
